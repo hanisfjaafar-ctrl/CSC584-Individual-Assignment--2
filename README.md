@@ -45,10 +45,10 @@ Group: CS2304C
    3. Profile View Page
       <img width="953" height="558" alt="image" src="https://github.com/user-attachments/assets/3a27ab18-9b35-4a54-b609-b9b2e0375729" />
       
-   4. View All Students Page
+   4. View All Students Profile Page
       <img width="953" height="555" alt="image" src="https://github.com/user-attachments/assets/8a5007d7-971d-4a61-a59d-4c1d0929aeb5" />
       
-   5. Search Students Page
+   5. Search Students Profile Page
       <img width="953" height="556" alt="image" src="https://github.com/user-attachments/assets/cd111a9c-b89e-44b7-ac90-6fc4dfb92951" />
 
 
